@@ -11,6 +11,10 @@ const OptionSchema = new Schema({
     type: Schema.Types.ObjectId,
     ref: 'Item',
   }],
+  createdAt: {
+    type: Date,
+    default: Date.now,
+  },
 });
 
 const Option = mongoose.model('Option', OptionSchema);
