@@ -14,7 +14,8 @@ const ItemSchema = new Schema({
   },
   options: [{
     type: Schema.Types.ObjectId,
-    ref: 'Option'
+    ref: 'Option',
+    select: false,
   }],
   createdAt: {
     type: Date,
